@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cztery zawody, jeden projekt – prototyp | ZSTI Gliwice</title>
+<link rel="stylesheet" href="scenariusz.css">
+</head>
+<body>
+
+<nav class="r-nav" aria-label="Rekrutacja">
+<ul>
+<li><span class="nlab">Rekrutacja:</span></li>
+<li><a href="../html/index.html">Strona główna</a></li>
+<li><a href="../html/06_technikum.html">Technikum</a></li>
+<li><a href="../html/06_technikum_elektryk.html">Elektryk</a></li>
+<li><a href="../html/06_technikum_informatyk.html">Informatyk</a></li>
+<li><a href="../html/06_technikum_programista.html">Programista</a></li>
+<li><a href="index.html" class="active">Scenariusz zawodów</a></li>
+<li><a href="dzien_z_zycia.html">Tydzień sali z grantu</a></li>
+<li><a href="../html/03_terminy_rekrutacji.html">Terminy</a></li>
+</ul>
+</nav>
+
+<div class="r-inner">
+
+<p class="sc-proto-badge">Prototyp — do testów i recenzji</p>
+<h1 class="sc-title">Cztery zawody, jeden projekt — kogo wołasz?</h1>
+<p id="sc-subtitle" class="sc-subtitle">Ten sam projekt szkoły — dwa różne konteksty. Wybierz historię i sprawdź, czym zajmują się technicy w Technikum nr 1 ZSTI.</p>
+<p class="dz-hint" style="margin-bottom:2rem"><a href="dzien_z_zycia.html"><strong>Tydzień sali z grantu</strong></a> — karuzela: typowy tydzień przed startem sali z budżetu obywatelskiego (~2 min na kierunek, ze slajdami awaryjnymi).</p>
+
+<section class="sc-interactive" aria-label="Interaktywny scenariusz">
+
+<div id="sc-progress" class="sc-progress" aria-hidden="true"></div>
+
+<!-- Wybór wariantu A/B -->
+<div id="sc-screen-variant" class="sc-screen">
+<p>Ten sam projekt szkoły — <strong>dwa różne konteksty</strong>. Wybierz historię, którą chcesz przejść. W obu poznasz <strong>cztery zawody</strong> i zobaczysz, kto za co odpowiada.</p>
+<div class="sc-mode-btns">
+<button type="button" id="sc-btn-variant-sklep" class="sc-btn">
+Sklepik szkolny
+<small>Sklep online, zamówienia, e-commerce</small>
+</button>
+<button type="button" id="sc-btn-variant-sala" class="sc-btn">
+Sala komputerowa
+<small>Budżet obywatelski, seniorzy, turniej gier</small>
+</button>
+</div>
+<p class="sc-start-hint">Nie wiesz od czego zacząć? Obie historie trwają ok. 5 minut w wersji krótkiej.</p>
+</div>
+
+<!-- Wybór trybu krótki/pełny -->
+<div id="sc-screen-mode" class="sc-screen" hidden>
+<p>Wybrany scenariusz: <strong id="sc-variant-label">—</strong></p>
+<p>Wybierz długość:</p>
+<div class="sc-mode-btns">
+<button type="button" id="sc-btn-short" class="sc-btn">
+Szybkie poznanie (~5 min)
+<small id="sc-mode-short-hint">Zobacz, czym zajmują się 4 zawody i jak współpracują</small>
+</button>
+<button type="button" id="sc-btn-full" class="sc-btn">
+Pełny scenariusz (<span id="sc-mode-full-time">~12 min</span>)
+<small id="sc-mode-full-hint">Więcej sytuacji: drukarka, apka na telefon, bezpieczeństwo…</small>
+</button>
+</div>
+<button type="button" id="sc-btn-back-variant" class="sc-btn sc-btn-link">← Zmień scenariusz</button>
+</div>
+
+<!-- Krok -->
+<div id="sc-screen-step" class="sc-screen" hidden>
+<p id="sc-situation" class="sc-situation"></p>
+<div id="sc-options" class="sc-options" role="group" aria-label="Wybierz odpowiedź"></div>
+<div id="sc-feedback" class="sc-feedback" hidden role="status" aria-live="polite"></div>
+<details id="sc-more-role" class="sc-more-role" hidden>
+<summary>Więcej o tym zawodzie</summary>
+<div></div>
+</details>
+<div id="sc-next-wrap" class="sc-next-wrap"></div>
+</div>
+
+<!-- Podsumowanie -->
+<div id="sc-screen-summary" class="sc-screen" hidden>
+<div id="sc-summary-intro"></div>
+<div id="sc-summary-reflection" class="sc-reflection"></div>
+
+<div id="sc-summary-hint" class="sc-hint"></div>
+
+<div class="sc-summary-grid">
+<div class="sc-summary-card"><strong>Technik elektryk</strong> — prąd, instalacje, pomiary, diagnostyka awarii.</div>
+<div class="sc-summary-card"><strong>Technik informatyk</strong> — sieci, serwery, OS, sprzęt; też strony web (INF.03) — często utrzymanie.</div>
+<div class="sc-summary-card"><strong>Technik programista</strong> — projektowanie, aplikacje web, mobile, desktop (INF.03, INF.04) — tworzenie od zera.</div>
+<div class="sc-summary-card"><strong>Technik cyberbezpieczeństwa</strong> — ochrona systemów i aplikacji przed włamaniami i wyciekiem danych.</div>
+</div>
+
+<p>Każdy kierunek daje <strong>maturę i dyplom technika</strong> — możesz iść na studia lub od razu szukać pracy. Szczegóły na stronach kierunków.</p>
+
+<div class="sc-kier-links">
+<a href="../html/06_technikum_elektryk.html">Technik elektryk<span>Instalacje, TAURON, pracownie</span></a>
+<a href="../html/06_technikum_informatyk.html">Technik informatyk<span>Sieci, systemy, urządzenia</span></a>
+<a href="../html/06_technikum_programista.html">Technik programista<span>Aplikacje web, mobile, desktop</span></a>
+<a href="../html/06_technikum_cyberbezpieczenstwo.html">Technik cyberbezpieczeństwa<span>Kierunek 351304, MEiN</span></a>
+</div>
+
+<button type="button" id="sc-continue-full" class="sc-btn sc-btn-primary" hidden>Zobacz pełny scenariusz</button>
+<button type="button" id="sc-btn-switch-variant" class="sc-btn" style="margin-top:12px">Spróbuj drugi wariant</button>
+<button type="button" id="sc-btn-restart" class="sc-btn sc-btn-link" style="margin-top:8px">Zacznij od nowa</button>
+
+<p style="margin-top:1rem;font-size:0.9rem"><a href="../html/06_technikum.html">← Powrót do Technikum</a> · <a href="../html/03_terminy_rekrutacji.html">Terminy rekrutacji</a></p>
+</div>
+
+</section>
+
+<!-- Warstwa tekstowa C -->
+<section class="sc-text-layer" id="opis-zawodow">
+<h2>Czym zajmują się zawody w Technikum nr 1 — opis dla rodzica i ucznia</h2>
+<div class="sc-text-intro">
+<p>Poniżej pełny opis czterech kierunków — nawet jeśli nie przechodzisz interaktywnego scenariusza. Scenariusz powyżej pokazuje te same zawody w jednej z dwóch historii (sklep szkolny lub sala komputerowa).</p>
+</div>
+
+<h3>Technik elektryk</h3>
+<p>Montuje, uruchamia i konserwuje <strong>instalacje elektryczne</strong> oraz maszyny i urządzenia elektryczne; wykonuje <strong>pomiary</strong>, diagnozuje usterki, dba o bezpieczeństwo (<strong>ELE.02</strong>, <strong>ELE.05</strong>). Praca w przemysle, u dystrybutorów energii (np. TAURON), w firmach instalatorskich. Po technikum: praca lub studia (elektrotechnika, energetyka, automatyka, OZE).</p>
+
+<h3>Technik informatyk</h3>
+<p><strong>INF.02:</strong> administracja systemów, urządzeń peryferyjnych, systemów operacyjnych, sieci, serwerów. <strong>INF.03:</strong> <strong>tworzenie i administrowanie</strong> stronami, aplikacjami webowymi i bazami — ta sama kwalifikacja co u programisty; informatyk częściej <strong>utrzymuje</strong> witryny i infrastrukturę, programista — <strong>projektuje i rozwija</strong> aplikacje od zera. Typowe pytanie: <em>„Dlaczego nie działa sieć / drukarka / strona na serwerze?”</em> Po technikum: dział IT, serwis, studia.</p>
+
+<h3>Technik programista</h3>
+<p><strong>INF.03:</strong> tworzenie stron WWW i aplikacji webowych, baz danych. <strong>INF.04:</strong> <strong>projektowanie oprogramowania</strong> (wymagania, plan), programowanie (Python, Java, C#, JavaScript…), <strong>testowanie</strong> aplikacji <strong>webowych, desktopowych i mobilnych</strong>. Typowe pytanie: <em>„Jak zbudować sklep / apkę / naprawić błąd w programie?”</em> Po technikum: junior programista, tester, studia.</p>
+
+<h3>Technik cyberbezpieczeństwa (351304)</h3>
+<p><strong>Zarządza bezpieczeństwem systemów i sieci</strong> (<strong>INF.11</strong>) oraz <strong>programuje i ocenia bezpieczeństwo aplikacji webowych</strong> (<strong>INF.12</strong>). Szuka zagrożeń, reaguje na próby włamań, uczy zespół bezpiecznych nawyków. Kierunek <strong>zatwierdzony przez MEiN</strong>. Po technikum: specjalista SOC, audyty, bezpieczeństwo aplikacji, studia (cyberbezpieczeństwo).</p>
+
+<h3>Współpraca</h3>
+<p>W jednej firmie lub szkole <strong>elektryk</strong> daje prąd, <strong>informatyk</strong> — sieć, serwery i utrzymanie witryn (INF.03), <strong>programista</strong> — projektowanie i rozwój aplikacji (INF.03, INF.04), <strong>technik cyberbezpieczeństwa</strong> — ochronę danych. Oboje IT (informatyk i programista) uczą się stron web — różnią się <strong>naciskiem</strong> w pracy.</p>
+
+<p><a href="../html/06_technikum.html">Strona Technikum</a> · <a href="../03_technikum/PROPOZYCJA_interaktywny_scenariusz_zawody.md">Dokumentacja propozycji (MD)</a></p>
+</section>
+
+</div>
+
+<script src="scenariusz.js"></script>
+</body>
+</html>

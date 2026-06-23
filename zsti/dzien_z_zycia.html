@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tydzień sali z grantu — cztery kierunki | ZSTI Gliwice</title>
+<link rel="stylesheet" href="scenariusz.css">
+</head>
+<body>
+
+<nav class="r-nav" aria-label="Rekrutacja">
+<ul>
+<li><span class="nlab">Rekrutacja:</span></li>
+<li><a href="../html/index.html">Strona główna</a></li>
+<li><a href="../html/06_technikum.html">Technikum</a></li>
+<li><a href="index.html">Scenariusz zawodów</a></li>
+<li><a href="dzien_z_zycia.html" class="active">Tydzień sali z grantu</a></li>
+<li><a href="../html/03_terminy_rekrutacji.html">Terminy</a></li>
+</ul>
+</nav>
+
+<div class="r-inner">
+
+<p class="sc-proto-badge">Prototyp — wariant C (pełny, ze slajdami awaryjnymi)</p>
+<h1 class="sc-title">Tydzień sali z grantu — cztery kierunki</h1>
+<p class="sc-subtitle"><strong>Sala z budżetu obywatelskiego</strong> — tydzień przed startem. Seniorzy rano, turniej po lekcjach. Zobacz, jak wygląda praca elektryka, informatyka, programisty i technika cyberbezpieczeństwa — <strong>plan i niespodzianki</strong>. Uzupełnienie scenariusza <a href="index.html">„Sala komputerowa”</a>.</p>
+
+<div class="sc-text-intro" style="margin-bottom:1.25rem">
+<p style="margin:0">Slajd <strong>1 jest wspólny</strong> — spotkanie całego zespołu i podział zadań. Potem przełącz zakładkę i zobacz <strong>wtorek–piątek</strong> u elektryka, informatyka, programisty lub technika cyberbezpieczeństwa (+ perspektywy i slajd awaryjny).</p>
+</div>
+
+<section class="dz-wrap" aria-label="Karuzela tydzień sali z grantu">
+
+<div id="dz-tabs" class="dz-tabs" role="tablist" aria-label="Wybierz kierunek"></div>
+
+<div id="dz-carousel" class="dz-carousel" role="group">
+
+<header class="dz-prof-header">
+<p id="dz-prof-tagline" class="dz-prof-tagline"></p>
+<h2 id="dz-prof-title" class="dz-prof-title"></h2>
+<p id="dz-prof-meta" class="dz-prof-meta"></p>
+<p id="dz-shared-note" class="dz-shared-note" hidden>Ten slajd jest <strong>wspólny</strong> — przełącz zakładkę kierunku i zobacz ten sam początek tygodnia.</p>
+<p id="dz-emergency-note" class="dz-emergency-note" hidden><strong>Slajd awaryjny</strong> — niespodziewane zdarzenie w tym samym projekcie.</p>
+</header>
+
+<article class="dz-slide">
+<p id="dz-slide-day" class="dz-slide-day"></p>
+<h3 id="dz-slide-title" class="dz-slide-title"></h3>
+<p id="dz-slide-body" class="dz-slide-body"></p>
+<p id="dz-slide-kwal" class="dz-slide-kwal" hidden></p>
+<a id="dz-slide-cta" class="dz-slide-cta" href="#" hidden>Pełny opis zawodu</a>
+</article>
+
+<footer class="dz-controls">
+<button type="button" id="dz-btn-prev" class="dz-btn-nav" aria-label="Poprzedni slajd">← Wstecz</button>
+<span id="dz-counter" class="dz-counter" aria-live="polite"></span>
+<button type="button" id="dz-btn-next" class="dz-btn-nav dz-btn-nav-next">Dalej →</button>
+</footer>
+
+<div id="dz-dots" class="dz-dots" aria-hidden="true"></div>
+
+</div>
+
+<button type="button" id="dz-jump-emergency" class="dz-jump-emergency">Przeszedłeś scenariusz? Zobacz, co jeszcze mogło pójść nie tak →</button>
+
+<p class="dz-hint">Na telefonie możesz <strong>przesuwać palcem</strong> w lewo i w prawo. <strong>8 slajdów</strong> na kierunek: spotkanie + tydzień + awaria (~2 min).</p>
+
+</section>
+
+<section class="sc-text-layer">
+<h2>Powiązane materiały</h2>
+<div class="sc-kier-links">
+<a href="index.html">Scenariusz „kogo wołasz?”<span>Sala komputerowa lub sklep — ~5 min</span></a>
+<a href="../html/06_technikum_elektryk.html">Technik elektryk<span>Instalacje, TAURON, pracownie</span></a>
+<a href="../html/06_technikum_informatyk.html">Technik informatyk<span>Sieci, systemy, urządzenia</span></a>
+<a href="../html/06_technikum_programista.html">Technik programista<span>Aplikacje web, mobile, desktop</span></a>
+<a href="../html/06_technikum_cyberbezpieczenstwo.html">Technik cyberbezpieczeństwa<span>Kierunek 351304, MEiN</span></a>
+</div>
+<p><a href="TYDZIEN_SALA_GRANTU.md">Copy źródłowe karuzeli (MD)</a> · <a href="SCENARIUSZ_B_sala_komputerowa.md">Scenariusz B — sala komputerowa (MD)</a></p>
+</section>
+
+</div>
+
+<script src="dzien-z-zycia.js"></script>
+</body>
+</html>

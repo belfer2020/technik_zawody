@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tydzień w szkole — cztery zawody | Paderek</title>
+<link rel="stylesheet" href="scenariusz.css">
+</head>
+<body>
+
+<nav class="r-nav" aria-label="Nawigacja">
+<ul>
+<li><span class="nlab">Prototyp:</span></li>
+<li><a href="index.html">Scenariusz zawodów</a></li>
+<li><a href="dzien_z_zycia.html" class="active">Tydzień w szkole</a></li>
+<li><a href="README.md">Dokumentacja (MD)</a></li>
+<li><a href="ANALIZA_kwalifikacje.md">Analiza kwalifikacji</a></li>
+</ul>
+</nav>
+
+<div class="r-inner">
+
+<p class="sc-proto-badge">Prototyp — do testów i recenzji</p>
+<h1 class="sc-title">Tydzień w szkole — cztery zawody</h1>
+<p class="sc-subtitle">Jeden projekt szkoły — <strong>wycieczka klasowa</strong>. Najpierw wspólne spotkanie i podział zadań, potem tydzień pracy każdego zawodu. Uzupełnienie scenariusza <a href="index.html">„kogo wołasz?”</a>.</p>
+
+<div class="sc-text-intro" style="margin-bottom:1.25rem">
+<p style="margin:0">Slajd <strong>1 jest wspólny</strong> dla wszystkich czterech zawodów — spotkanie zespołu. Potem przełącz zakładkę i zobacz, jak wygląda <strong>wtorek–piątek</strong> u logistyka, turysty, ekonomisty lub informatyka.</p>
+</div>
+
+<section class="dz-wrap" aria-label="Karuzela tydzień w szkole">
+
+<div id="dz-tabs" class="dz-tabs" role="tablist" aria-label="Wybierz zawód"></div>
+
+<div id="dz-carousel" class="dz-carousel" role="group">
+
+<header class="dz-prof-header">
+<p id="dz-prof-tagline" class="dz-prof-tagline"></p>
+<h2 id="dz-prof-title" class="dz-prof-title"></h2>
+<p id="dz-prof-meta" class="dz-prof-meta"></p>
+<p id="dz-shared-note" class="dz-shared-note" hidden>Ten slajd jest <strong>wspólny</strong> — przełącz zakładkę zawodu i zobacz ten sam początek tygodnia.</p>
+</header>
+
+<article class="dz-slide">
+<p id="dz-slide-day" class="dz-slide-day"></p>
+<h3 id="dz-slide-title" class="dz-slide-title"></h3>
+<p id="dz-slide-body" class="dz-slide-body"></p>
+<p id="dz-slide-kwal" class="dz-slide-kwal" hidden></p>
+<a id="dz-slide-cta" class="dz-slide-cta" href="#" hidden>Pełny opis zawodu</a>
+</article>
+
+<footer class="dz-controls">
+<button type="button" id="dz-btn-prev" class="dz-btn-nav" aria-label="Poprzedni slajd">← Wstecz</button>
+<span id="dz-counter" class="dz-counter" aria-live="polite"></span>
+<button type="button" id="dz-btn-next" class="dz-btn-nav dz-btn-nav-next">Dalej →</button>
+</footer>
+
+<div id="dz-dots" class="dz-dots" aria-hidden="true"></div>
+
+</div>
+
+<p class="dz-hint">Na telefonie możesz <strong>przesuwać palcem</strong> w lewo i w prawo. 6 slajdów: spotkanie zespołu + 4 dni pracy + perspektywy (~1–2 min).</p>
+
+</section>
+
+<section class="sc-text-layer">
+<h2>Powiązane materiały</h2>
+<div class="sc-kier-links">
+<a href="index.html">Scenariusz „kogo wołasz?”<span>Wycieczka klasowa lub festiwal — ~5 min</span></a>
+<a href="index.html#technik-logistyk">Technik logistyk<span>Magazyn, centra logistyczne, transport</span></a>
+<a href="index.html#technik-turystyka">Technik organizacji turystyki<span>Biura podróży, eventy, turystyka</span></a>
+<a href="index.html#technik-ekonomista">Technik ekonomista<span>Księgowość, HR, administracja</span></a>
+<a href="index.html#technik-informatyk">Technik informatyk<span>IT, serwisy, aplikacje web</span></a>
+</div>
+<p><a href="TYDZIEN_W_SZKOLE.md">Copy źródłowe karuzeli (MD)</a> · <a href="PROPOZYCJA_scenariusze.md">Dokumentacja propozycji (MD)</a></p>
+</section>
+
+</div>
+
+<script src="dzien-z-zycia.js"></script>
+</body>
+</html>

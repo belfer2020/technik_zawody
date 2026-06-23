@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cztery zawody, jeden projekt – prototyp | Paderek</title>
+<link rel="stylesheet" href="scenariusz.css">
+</head>
+<body>
+
+<nav class="r-nav" aria-label="Nawigacja">
+<ul>
+<li><span class="nlab">Prototyp:</span></li>
+<li><a href="index.html" class="active">Scenariusz zawodów</a></li>
+<li><a href="dzien_z_zycia.html">Tydzień w szkole</a></li>
+<li><a href="README.md">Dokumentacja (MD)</a></li>
+<li><a href="ANALIZA_kwalifikacje.md">Analiza kwalifikacji</a></li>
+</ul>
+</nav>
+
+<div class="r-inner">
+
+<p class="sc-proto-badge">Prototyp — do testów i recenzji</p>
+<h1 class="sc-title">Cztery zawody, jeden projekt — kogo wołasz?</h1>
+<p id="sc-subtitle" class="sc-subtitle">Ten sam projekt szkoły — dwa różne konteksty. Wybierz historię i sprawdź, czym zajmują się technicy: technik logistyk, technik organizacji turystyki, technik ekonomista, technik informatyk.</p>
+
+<section class="sc-interactive" aria-label="Interaktywny scenariusz">
+
+<div id="sc-progress" class="sc-progress" aria-hidden="true"></div>
+
+<div id="sc-screen-variant" class="sc-screen">
+<p>Ten sam projekt szkoły — <strong>dwa różne konteksty</strong>. Wybierz historię, którą chcesz przejść. W obu poznasz <strong>cztery zawody</strong> i zobaczysz, kto za co odpowiada.</p>
+<div class="sc-mode-btns">
+<button type="button" id="sc-btn-variant-wycieczka" class="sc-btn">
+Wycieczka klasowa
+<small>3 dni, 45 uczniów, zapisy online</small>
+</button>
+<button type="button" id="sc-btn-variant-festiwal" class="sc-btn">
+Festiwal turystyczny
+<small>Grant szkoły, stoiska, goście z zagranicy</small>
+</button>
+</div>
+<p class="sc-start-hint">Nie wiesz od czego zacząć? Obie historie trwają ok. 5 minut w wersji krótkiej.</p>
+</div>
+
+<div id="sc-screen-mode" class="sc-screen" hidden>
+<p>Wybrany scenariusz: <strong id="sc-variant-label">—</strong></p>
+<p>Wybierz długość:</p>
+<div class="sc-mode-btns">
+<button type="button" id="sc-btn-short" class="sc-btn">
+Szybkie poznanie (~5 min)
+<small id="sc-mode-short-hint">Zobacz, czym zajmują się 4 zawody i jak współpracują</small>
+</button>
+<button type="button" id="sc-btn-full" class="sc-btn">
+Pełny scenariusz (<span id="sc-mode-full-time">~12 min</span>)
+<small id="sc-mode-full-hint">Więcej sytuacji: magazyn, budżet, obsługa klienta…</small>
+</button>
+</div>
+<button type="button" id="sc-btn-back-variant" class="sc-btn sc-btn-link">← Zmień scenariusz</button>
+</div>
+
+<div id="sc-screen-step" class="sc-screen" hidden>
+<p id="sc-situation" class="sc-situation"></p>
+<div id="sc-options" class="sc-options" role="group" aria-label="Wybierz odpowiedź"></div>
+<div id="sc-feedback" class="sc-feedback" hidden role="status" aria-live="polite"></div>
+<details id="sc-more-role" class="sc-more-role" hidden>
+<summary>Więcej o tym zawodzie</summary>
+<div></div>
+</details>
+<div id="sc-next-wrap" class="sc-next-wrap"></div>
+</div>
+
+<div id="sc-screen-summary" class="sc-screen" hidden>
+<div id="sc-summary-intro"></div>
+<div id="sc-summary-reflection" class="sc-reflection"></div>
+<div id="sc-summary-hint" class="sc-hint"></div>
+
+<div class="sc-summary-grid">
+<div class="sc-summary-card"><strong>Technik logistyk</strong> — magazyn, zapasy, transport, dokumenty przewozowe (SPL.01, SPL.04).</div>
+<div class="sc-summary-card"><strong>Technik organizacji turystyki</strong> — program podróży, rezerwacje, obsługa klienta (HGT.07, HGT.08).</div>
+<div class="sc-summary-card"><strong>Technik ekonomista</strong> — budżet, dokumentacja, faktury, kadry i finanse (EKA.04, EKA.05).</div>
+<div class="sc-summary-card"><strong>Technik informatyk</strong> — sieć, sprzęt, strony i systemy zapisów (INF.02, INF.03).</div>
+</div>
+
+<p>Każdy kierunek daje <strong>maturę i dyplom technika</strong> — możesz iść na studia lub od razu szukać pracy. Szczegóły w opisach poniżej.</p>
+
+<div class="sc-kier-links">
+<a href="#technik-logistyk">Technik logistyk<span>Magazyn, centra logistyczne, transport</span></a>
+<a href="#technik-turystyka">Technik organizacji turystyki<span>Biura podróży, eventy, turystyka</span></a>
+<a href="#technik-ekonomista">Technik ekonomista<span>Księgowość, HR, administracja</span></a>
+<a href="#technik-informatyk">Technik informatyk<span>IT, serwisy, aplikacje web</span></a>
+</div>
+
+<button type="button" id="sc-continue-full" class="sc-btn sc-btn-primary" hidden>Zobacz pełny scenariusz</button>
+<button type="button" id="sc-btn-switch-variant" class="sc-btn" style="margin-top:12px">Spróbuj drugi wariant</button>
+<button type="button" id="sc-btn-restart" class="sc-btn sc-btn-link" style="margin-top:8px">Zacznij od nowa</button>
+</div>
+
+</section>
+
+<p class="dz-hint" style="margin-bottom:2.5rem"><a href="dzien_z_zycia.html"><strong>Tydzień w szkole</strong></a> — najpierw wspólne spotkanie zespołu, potem tydzień pracy każdego zawodu przy jednej wycieczce (~1–2 min).</p>
+
+<section class="sc-text-layer" id="opis-zawodow">
+<h2>Czym zajmują się zawody — opis dla rodzica i ucznia</h2>
+<div class="sc-text-intro">
+<p>Poniżej pełny opis czterech kierunków — nawet jeśli nie przechodzisz interaktywnego scenariusza. Scenariusz powyżej pokazuje te same zawody w jednej z dwóch historii (wycieczka klasowa lub festiwal turystyczny).</p>
+</div>
+
+<h3 id="technik-logistyk">Technik logistyk (333107)</h3>
+<p><strong>SPL.01:</strong> przyjmowanie, przechowywanie i wydawanie towarów; monitorowanie zapasów; programy magazynowe; dokumentacja magazynowa. <strong>SPL.04:</strong> planowanie, organizowanie i dokumentowanie transportu. Po technikum: magazyny, centra logistyczne, spedycja, studia (logistyka).</p>
+
+<h3 id="technik-turystyka">Technik organizacji turystyki (422104)</h3>
+<p><strong>HGT.07:</strong> projektowanie i zamawianie imprez i usług turystycznych — program, trasy, rezerwacje. <strong>HGT.08:</strong> informacja turystyczna, obsługa klienta, rozliczanie imprez. Po technikum: biura podróży, hotele, eventy, studia (turystyka, rekreacja).</p>
+
+<h3 id="technik-ekonomista">Technik ekonomista (331403)</h3>
+<p><strong>EKA.04:</strong> dokumentacja biurowa i magazynowa, sprzedaży, majątek, biznesplan, przepisy prawa. <strong>EKA.05:</strong> kadry, płace, podatki, rozliczenia finansowe z kontrahentami. Po technikum: biura rachunkowe, dział kadr, administracja, studia (ekonomia, finanse).</p>
+
+<h3 id="technik-informatyk">Technik informatyk (351203)</h3>
+<p><strong>INF.02:</strong> komputery, sieć, serwery, urządzenia peryferyjne. <strong>INF.03:</strong> strony WWW, bazy danych, aplikacje webowe. Po technikum: dział IT, serwis, studia (informatyka).</p>
+
+<h3>Współpraca</h3>
+<p>W jednej firmie lub szkole <strong>technik organizacji turystyki</strong> planuje ofertę i obsługuje klientów, <strong>logistyk</strong> pilnuje magazynu i transportu, <strong>ekonomista</strong> — budżetu i dokumentów, <strong>informatyk</strong> — systemów IT i stron zapisów. W scenariuszu widzisz, jak te role się uzupełniają.</p>
+
+<p><a href="PROPOZYCJA_scenariusze.md">Dokumentacja propozycji (MD)</a> · <a href="ANALIZA_kwalifikacje.md">Analiza kwalifikacji (MD)</a></p>
+</section>
+
+</div>
+
+<script src="scenariusz.js"></script>
+</body>
+</html>
